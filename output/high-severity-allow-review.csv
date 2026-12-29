@@ -1,0 +1,3 @@
+event_id,asset,service,severity,event_type,decision,analysis_status
+EVENT-0004,LAB-02,Consultation,high,login,allow,Needs Investigation
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,Needs Investigation

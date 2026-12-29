@@ -1,0 +1,4 @@
+asset,total_alerts,high_severity,allow_count,deny_count,review_count
+LAB-01,8,3,1,2,5
+LAB-02,10,4,5,1,4
+LAB-03,6,3,1,2,3
